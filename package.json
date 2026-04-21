@@ -1,0 +1,16 @@
+{
+  "name": "tonofcov-func-bin",
+  "version": "0.0.1",
+  "description": "FunC compiler WASM binary for tonofcov — debugger build with stack overflow fix",
+  "license": "GPL-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nickelc0/tonofcov-func-bin.git"
+  },
+  "files": [
+    "dist/funcfiftlib.js",
+    "dist/funcfiftlib.wasm",
+    "index.js"
+  ],
+  "main": "index.js"
+}
